@@ -1,12 +1,12 @@
 To install the framework using composer, open a terminal and navigate to one directory higher than the directory that you wish to install SECC to. Run the following command...  
-`composer create-project theallmightyjohn/secc-mvc [name-ofinstall-directory] dev-master`  
+`composer create-project theallmightyjohn/secc [name-ofinstall-directory] dev-master`  
 ... and wait for the files to be downloaded.  
 
 To install the framework using git open a terminal and navigate to one directory higher than the directory you want to install the framework to. Clone the repo with the following command.  
 
-`git clone https://github.com/theallmightyjohnmanning/secc-mvc [name-of-directory-you-are-installing-to]`  
+`git clone https://github.com/theallmightyjohnmanning/secc [name-of-directory-you-are-installing-to]`  
 
-Alternitively you can [download](https://github.com/theallmightyjohnmanning/secc-mvc/archive/master.zip) a zipped version and extract it's contents into the directory you want to install the framework to.
+Alternitively you can [download](https://github.com/theallmightyjohnmanning/secc/archive/master.zip) a zipped version and extract it's contents into the directory you want to install the framework to.
 
 You will need to ensure that the contents of the public folder are in your document root. You can either change your server's vhost to point the document root to the public folder or simply move it's contents into your current document root. Here is a vhost example taken from the xampp server that it was developed on.  
 
