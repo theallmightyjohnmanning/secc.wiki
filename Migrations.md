@@ -1,0 +1,5 @@
+### Summary 
+Database migrations are used as a type of version control for your database. If you are changing the table structure of the database for your app often in your development sandbox, it can be tedious for developers to have the same version of the database that everyone has. With migrations you are guaranteed to have the same database structure everywhere.  
+
+### Usage
+The preferred method of creating a migration file is from the LACE interface with the command `migrate:make:table_name`. This will create a `.php` file in the `app/database` directory. This file must be named the same as the database table that the schema describes and make use of the `illuminate database` `Capsule::schema()` method. When you run the `database migrate:up` or `database migrate:down` commands in LACE, the system will loop through all files in the `app/database` directory running the appropriate method on your database.
