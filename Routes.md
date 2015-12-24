@@ -32,20 +32,20 @@ These are json key/value pairs pointing to specific attributes of the route.
 
 ### Route With URL Paramaters
 Your route's path can also have parameters. Let's say you have a profile route like the original example. You can pass the username into your route's method by adding a variable to the path. This is the same as native PHP and the GET variables passed like `http://yourwebsite.com/profile?user=username`, only it has a more user friendly architecture. So if you wanted a url like the one described your route file would look like this...   
-
+```json
     {   
         "name": "profile-user",  
         "path": "profile/{username}",  
         "controller": "ProfileController",  
         "method": "profile"  
     }  
-
+```
 Your route's method would then have to accept a parameter when it's called. So if you wanted to access a user's profile using this route you would setup your method like the following...  
-
+```php
     public function profile($username)
     {
         // Use the $username variable passed in through the url.
     }  
-
+```
 ### Deleting A Route
 If you need to delete a route, the recommended way to do so is using the LACE interface. Use the command `route delete:name`, this will delete the route's json file from the `app/routes` directory as well as remove it's key from the `app/containers/routes.json` file. You will of course need to clean up any views or controllers that are using this route manually however.
