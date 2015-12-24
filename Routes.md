@@ -15,14 +15,14 @@ Let's say you enter the following as your answers.
 **3:)** about  
 
 This will generate a new route in the `app/routes` directory named `about.json`. That file will look like the following.  
-
+```json
     {   
         "name": "about",  
         "path": "about",  
         "controller": "PageController",  
         "method": "about"  
     }   
-
+```
 ### Basic Route
 These are json key/value pairs pointing to specific attributes of the route.  
 `name` - _The pointer to this route_  
