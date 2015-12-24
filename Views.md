@@ -20,7 +20,11 @@ $view->render('path.to.view')
 ```
 
 ### Rendering VS Storing
-There may be a case where you want to simply use a view to be returned as a string instead of actually displaying the view in the browser. An example of this is the `view make:name` command. It uses the "make" method to generate a string using a code template stored in `app/views/templates/code/view-empty.blade.php`. This file uses the Blade syntax and logic to generate a string of boiler plate code that will generate a view. The method stores the template in a variable using the make method like this `$template = App::service('View')->make('templates/code/view-empty');`. On the other hand, if you simply want to use the view to be displayed in the browser the render method is preferred. It echos the view for you so you can simply call 
+There may be a case where you want to simply use a view to be returned as a string instead of actually displaying the view in the browser. An example of this is the `view make:name` command. It uses the "make" method to generate a string using a code template stored in `app/views/templates/code/view-empty.blade.php`. This file uses the Blade syntax and logic to generate a string of boiler plate code that will generate a view. The method stores the template in a variable using the make method like this 
+```php
+$template = App::service('View')->make('templates/code/view-empty');
+```
+On the other hand, if you simply want to use the view to be displayed in the browser the render method is preferred. It echos the view for you so you can simply call 
 ```php
 App::service('View')->render('path.to.view')
 ```   
