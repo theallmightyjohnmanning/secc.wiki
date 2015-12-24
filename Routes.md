@@ -21,9 +21,7 @@ This will generate a new route in the `app/routes` directory named `about.json`.
         "path": "about",  
         "controller": "PageController",  
         "method": "about"  
-    }  
-
-Your route will also be added to the routes container in `app/containers/routes.json`. You can alternatively create the route json file and add it to the container manually, but using LACE is faster.  
+    }   
 
 ### Basic Route
 These are json key/value pairs pointing to specific attributes of the route.  
