@@ -14,6 +14,7 @@ The key is `hash` and the settings are `algo` and `cost` with their respective v
 ```php 
 Config::get()
 ```  ....   
+
 ```php
 App::service('Config')->get('name-of-config-element')  
 ```
