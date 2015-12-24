@@ -1,6 +1,6 @@
 ### Summary
 SECC uses the [psr-4](https://www.reddit.com/r/PHP/comments/1kvr1f/the_new_autoloading_standard_psr4_passes_entrance) auto loading standard. To make things simple, it's using the composer auto loading file. In the `composer.json` file you will see the following object...  
-
+```json
     "autoload": {
 
 		"psr-4": {
@@ -8,10 +8,10 @@ SECC uses the [psr-4](https://www.reddit.com/r/PHP/comments/1kvr1f/the_new_autol
 			"SECC\\": "app/"
 		}
 	},  
-
+```
 Don't modify this line, but you may add to it if you wish. For example, you want to have your own namespace, you would add to the object like this .....
 
-
+```json
      "autoload": {
 
 		"psr-4": {
@@ -20,7 +20,7 @@ Don't modify this line, but you may add to it if you wish. For example, you want
                         "MyNameSpace\\": "your-namespace-directory"
 		}
 	},  
-
+```
 You would then need to dump the auto load file. Use the composer command `composer dump-autoload -o`. This will generate a namespace auto loading system in your own directory outside of the app folder. This however is not necessary if you do not intend to use your code outside of the SECC framework. You may simply extend SECC by adding services to it's container.  
 
 Click [here](https://getcomposer.org/doc/04-schema.md#autoload) for official composer psr-4 auto loading documentation.  
