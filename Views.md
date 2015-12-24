@@ -13,9 +13,9 @@ App::service('View')
 Now you can access any methods on the view class. You may even want to store it in a variable like this 
 ```php 
 $view =  App::service('View'); 
-```. 
-Now you can access it's methods like 
-```php
+
+// Now you can access it's methods like 
+
 $view->render('path.to.view')
 ```
 
