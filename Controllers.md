@@ -3,7 +3,7 @@ Controllers are the component in SECC MVC that direct how data should be manipul
 
 ### Usage
 The example controller provided is named `HomeController`. It's contents are as follows....   
-
+```php
     namespace SECC\Controllers;
 
     use SECC\App;
@@ -16,5 +16,5 @@ The example controller provided is named `HomeController`. It's contents are as 
 	  	    App::service('View')->render('templates.frontend.pages.home');
 	    }
     }  
-
+```
 The route `home` calls `HomeController` controller and the method `index` in it's json file. From here you may execute whatever logic you wish. Here we are simply rendering a view.
