@@ -9,7 +9,7 @@ All filters must contain a `main()` method. This method must return a `true` or 
 
 ### Attaching Filters To Routes
 To attach a filter to route, open the route's json file and add the `"filters"` key. The value must be an array. You can attach as many filters as you want to a route's filters array and all filters will need to return `true` before the route is executed. If you want to attach the premade `CSRF` filter to a route, your route json file should look like the following...  
-
+```json
     {
         "name": "name",  
         "path": "path",  
@@ -17,6 +17,6 @@ To attach a filter to route, open the route's json file and add the `"filters"` 
         "method": "method",
         "filters": ["CSRF"]
     }  
-
+```
 ### Deleting Filters
 The recommended way to delete a filter is to use LACE. Use the command `filter delete:name`. You will of course need to clean up any routes that are making use of the filter. If a route is attempting to call a filter that doesn't exist your application will throw an exception.
