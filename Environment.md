@@ -11,7 +11,9 @@ The `environment.json` should contain all of your environment specific informati
 	},  
 ```
 The key is `hash` and the settings are `algo` and `cost` with their respective values. To access these values you must make use of the config service. You can access configuration values with the following call to   
-```php Config::get() ```....   
+```php
+Config::get() 
+```....   
 
 ```php  
 App::service('Config')->get('name-of-config-element')  
